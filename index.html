@@ -286,6 +286,47 @@
       background: rgba(12,14,19,.55);
     }
 
+    .characters {
+      display: grid;
+      gap: 16px;
+    }
+
+    .character {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 18px;
+      backdrop-filter: blur(9px);
+    }
+
+    .character-photo {
+      display: block;
+      width: 150px;
+      height: 180px;
+      flex: 0 0 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      background: var(--panel2);
+      border: 1px solid var(--line);
+    }
+
+    .character-info {
+      min-width: 0;
+    }
+
+    .character-info h3 {
+      margin: 0 0 8px;
+      font-size: 1.1rem;
+    }
+
+    .character-info p {
+      margin: 0;
+      color: var(--muted);
+    }
+
     @media (max-width: 700px) {
 
       body {
@@ -304,6 +345,17 @@
       .section-head {
         align-items: start;
         flex-direction: column;
+      }
+
+      .character {
+        flex-direction: column;
+      }
+
+      .character-photo {
+        width: 100%;
+        max-width: 220px;
+        height: 220px;
+        flex-basis: auto;
       }
 
       .episode {
@@ -356,6 +408,10 @@
 
         <a class="btn secondary" href="#obra">
           Conhecer a obra
+        </a>
+
+        <a class="btn secondary" href="#personagens">
+          Personagens
         </a>
       </div>
     </div>
@@ -475,6 +531,58 @@ Entre os desafios profissionais, os conflitos conjugais e os sentimentos que com
 </div>
 
 </div>
+
+      </div>
+    </section>
+
+    <section id="personagens">
+
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Conheça o elenco</div>
+          <h2>Personagens</h2>
+        </div>
+      </div>
+
+      <div class="characters">
+
+        <!-- Para adicionar um personagem, copie o bloco .character.
+             Troque o caminho da imagem, o nome e o texto da descrição. -->
+        <article class="character">
+          <img
+            class="character-photo"
+            src="imagens/Haruki Sato.png"
+            alt="Imagem do personagem 1"
+          >
+          <div class="character-info">
+            <h3>Haruki Sato (佐藤 春樹) </h3>
+            <p>Haruki Sato é o protagonista da história. É um jovem estudante de 18 anos, mora em San’ya (三谷). Estuda Tokyo Metropolitan Toyama High School (東京都立戸山高等学校) pela manhã e trabalha na Tanaka Motors pela tarde. É um jovem um pouco tímido, mas é esforçado e dedicado a sua vida profissional e acadêmica. </p>
+          </div>
+        </article>
+
+        <article class="character">
+          <img
+            class="character-photo"
+            src="imagens/personagem-02.png"
+            alt="Imagem do personagem 2"
+          >
+          <div class="character-info">
+            <h3>Nome do personagem 2</h3>
+            <p>Escreva aqui a descrição do personagem.</p>
+          </div>
+        </article>
+
+        <article class="character">
+          <img
+            class="character-photo"
+            src="imagens/personagem-03.png"
+            alt="Imagem do personagem 3"
+          >
+          <div class="character-info">
+            <h3>Nome do personagem 3</h3>
+            <p>Escreva aqui a descrição do personagem.</p>
+          </div>
+        </article>
 
       </div>
     </section>
